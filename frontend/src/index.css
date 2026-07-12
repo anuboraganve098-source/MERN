@@ -1,0 +1,45 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-height:100vh;
+
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #eff6ff,
+    #d6f0ff,
+    #f8fbff
+  );
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  width:350px;
+  height:350px;
+  background:#60a5fa;
+  border-radius:50%;
+  filter:blur(120px);
+  top:-100px;
+  left:-100px;
+  z-index:-1;
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  width:350px;
+  height:350px;
+  background:#93c5fd;
+  border-radius:50%;
+  filter:blur(120px);
+  bottom:-100px;
+  right:-100px;
+  z-index:-1;
+}

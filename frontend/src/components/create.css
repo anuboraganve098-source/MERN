@@ -1,0 +1,202 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.book-creation-main-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #dbeafe,
+        #eff6ff,
+        #e0f2fe,
+        #f8fbff
+    );
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* Background Glow */
+
+.book-creation-main-container::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+    height:450px;
+
+    background:#60a5fa;
+
+    border-radius:50%;
+
+    filter:blur(140px);
+
+    top:-120px;
+    left:-120px;
+
+}
+
+.book-creation-main-container::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+    height:400px;
+
+    background:#bfdbfe;
+
+    border-radius:50%;
+
+    filter:blur(140px);
+
+    bottom:-120px;
+    right:-120px;
+
+}
+
+.create-box{
+
+    position:relative;
+
+    z-index:2;
+
+    width:470px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(20px);
+
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.10),
+        inset 0 1px 1px rgba(255,255,255,.4);
+
+}
+
+.create-title{
+
+    text-align:center;
+
+    font-size:42px;
+
+    color:#2563eb;
+
+    margin-bottom:10px;
+
+}
+
+.create-subtitle{
+
+    text-align:center;
+
+    color:#475569;
+
+    margin-bottom:30px;
+
+}
+
+label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#1e293b;
+
+    font-weight:600;
+
+}
+
+input{
+
+    width:100%;
+
+    height:50px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    padding-left:18px;
+
+    font-size:17px;
+
+    background:rgba(255,255,255,.45);
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s;
+
+}
+
+input:focus{
+
+    border:2px solid #3b82f6;
+
+    box-shadow:0 0 15px rgba(59,130,246,.25);
+
+}
+
+.create-book-btn{
+
+    width:100%;
+
+    height:55px;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        #60a5fa,
+        #2563eb
+    );
+
+    color:white;
+
+    font-size:19px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.create-book-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(37,99,235,.30);
+
+}

@@ -1,0 +1,384 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.logout-box{
+    width:95%;
+    margin:25px auto;
+
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+
+    padding:18px 25px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   SEARCH BAR
+=========================== */
+
+.searchbar{
+
+    width:520px;
+    height:48px;
+
+    border:none;
+    outline:none;
+
+    border-radius:15px;
+
+    padding-left:20px;
+
+    font-size:18px;
+
+    background:rgba(255,255,255,.55);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.logout-style{
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:14px 22px;
+
+    margin-left:18px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.logout-style:hover{
+
+    transform:translateY(-3px);
+
+    background:#dc2626;
+
+}
+
+.createbutton-style{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:14px 22px;
+
+    margin-left:18px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.createbutton-style:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.cart-button-style{
+
+    background:#38bdf8;
+
+    color:white;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:14px 22px;
+
+    margin-left:18px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+.cart-number{
+
+    font-weight:bold;
+
+    color:white;
+
+}
+
+/* ===========================
+   PAGE HEADING
+=========================== */
+
+h1{
+
+    text-align:center;
+
+    font-size:55px;
+
+    margin-top:25px;
+
+    margin-bottom:40px;
+
+    color:#0f172a;
+
+}
+
+/* ===========================
+   CARD CONTAINER
+=========================== */
+
+.card-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:35px;
+
+    padding:10px 40px 60px;
+
+}
+
+/* ===========================
+   GLASS CARD
+=========================== */
+
+.card{
+
+    position:relative;
+
+    width:290px;
+
+    min-height:430px;
+
+    padding:20px;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.16);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+        0 10px 35px rgba(31,38,135,.12),
+        inset 0 1px 1px rgba(255,255,255,.35);
+
+    transition:.4s;
+}
+
+/* ===========================
+   GLASS SHINE
+=========================== */
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:120px;
+
+    height:500px;
+
+    background:rgba(255,255,255,.35);
+
+    left:-170px;
+
+    top:-100px;
+
+    transform:rotate(25deg);
+
+    transition:1s;
+
+}
+
+.card:hover::before{
+
+    left:400px;
+
+}
+
+/* ===========================
+   CARD HOVER
+=========================== */
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 20px 40px rgba(37,99,235,.20);
+
+}
+
+/* ===========================
+   BOOK IMAGE
+=========================== */
+
+.img-style-book{
+
+    width:180px;
+
+    height:230px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    margin:auto;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.img-style-book:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================
+   BOOK TITLE
+=========================== */
+
+.card h4{
+
+    margin-top:18px;
+
+    font-size:24px;
+
+    color:#2563eb;
+
+    text-transform:capitalize;
+
+}
+
+/* ===========================
+   AUTHOR
+=========================== */
+
+.card h3{
+
+    margin-top:12px;
+
+    color:#374151;
+
+    font-size:22px;
+
+}
+
+/* ===========================
+   PRICE ROW
+=========================== */
+
+.price-row-style{
+
+    margin-top:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.add-to-cart-style{
+
+    background:linear-gradient(
+        135deg,
+        #60a5fa,
+        #2563eb
+    );
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px 18px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.add-to-cart-style:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 10px 20px rgba(37,99,235,.30);
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
